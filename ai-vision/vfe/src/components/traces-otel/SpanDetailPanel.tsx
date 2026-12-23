@@ -685,7 +685,7 @@ export function SpanDetailPanel({
       {span.costCoverage?.additive &&
         span.usage?.cost?.nativeCurrency &&
         span.usage.cost.nativeCurrency !== "USD" &&
-        span.usage.cost.nativeTotal != null && (
+        typeof span.usage.cost.nativeTotal === "string" && (
           <p className="text-xs text-muted-foreground">
             {t("modelPricing.tariff.nativeAmount", {
               currency: span.usage.cost.nativeCurrency,
