@@ -6187,6 +6187,38 @@
     "refresh": "費用分析を更新"
   },
   "modelPricing": {
+    "import": {
+      "title": "価格ルールをインポート",
+      "description": "JSON または YAML のルール（最大500件）を保存前に検証できます。このスペースに適用開始日時付きの新しいルールを作成します。",
+      "format": "ドキュメント形式",
+      "document": "ルールドキュメント",
+      "file": "JSON または YAML をアップロード",
+      "fileLimit": "ドキュメントが1 MiBを超えています。",
+      "example": "例を読み込む",
+      "validated": "{{count}} 件のルールを検証済み",
+      "preview": "検証とプレビュー",
+      "commit": "ルールをインポート",
+      "error": "価格ルールをインポートできませんでした。"
+    },
+    "tariff": {
+      "discount": "決済倍率 {{value}}",
+      "conversion": "通貨1単位あたりのUSD：{{value}}",
+      "overrides": "{{count}} 件の条件付き料金",
+      "nativeAmount": "元の通貨の費用：{{currency}} {{value}}",
+      "meters": {
+        "input": "入力トークン",
+        "output": "出力トークン",
+        "cacheReadInput": "キャッシュ読み取りトークン",
+        "cacheWriteInput": "キャッシュ書き込みトークン",
+        "reasoning": "推論トークン",
+        "images": "画像枚数",
+        "videoSeconds": "動画の秒数",
+        "audioSeconds": "音声の秒数",
+        "characters": "文字数",
+        "requests": "リクエスト数",
+        "embeddingTokens": "埋め込みトークン"
+      }
+    },
     "observability": {
       "recordedCost": "連携元の費用",
       "sourceCostsHint": "連携元から提供された金額です。"
@@ -6396,6 +6428,8 @@
           "reference": "選択した参考単価"
         },
         "reasons": {
+          "tariff_condition_missing": "条件付き料金に必要な使用量または仕様が不足しています",
+          "invalid_reported_cost": "報告された費用または通貨換算が無効です",
           "officialPrice": "このモデルの公式料金がないため、推計できません。",
           "publisherExchangeRate": "提供元の料金が別の通貨で表示されています。費用の推計には為替レートが必要です。",
           "price": "適用できるトークン単価が不足しているため、全額を推計できません。",
@@ -7192,7 +7226,12 @@
     "partiallyConnected": "一部接続済み",
     "variantAlreadyRegistered": "この接続方法は設定済みです。既存のプロジェクト設定を使用してください。",
     "variantPending": "この接続方法には既存のプロジェクトがあります。その設定を使用し、最初のトレースを待ってください。",
-    "client": { "desktop": "デスクトップアプリ", "ide": "Qoder IDE", "cli": "CLI", "jetbrains": "JetBrains" },
+    "client": {
+      "desktop": "デスクトップアプリ",
+      "ide": "Qoder IDE",
+      "cli": "CLI",
+      "jetbrains": "JetBrains"
+    },
     "agentCheckHelp": "このマシンに {{name}} がインストールされていて、新しいタスクを開始できることを確認します。",
     "appOrCliCheckHelp": "{{name}} アプリがインストールされていることを確認するか、ターミナルで以下のコマンドを実行してバージョン番号が表示されることを確認します。その後、{{name}} で新しいタスクを開始できることを確認します。",
     "qoderDesktopCheckHelp": "macOS で Qoder.app を開き、新しいタスクを開始できることを確認します。",
